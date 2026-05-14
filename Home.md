@@ -11,11 +11,14 @@ This project provides lightweight, tool-neutral rules for AI coding agents. It h
 - changelog hygiene;
 - tool-specific adapters.
 
+New: Production Discipline rule packs for deployment integrity, schema discipline, truthful status reporting, and no phantom references.
+
 ## Start here
 
 - [Getting Started](Getting-Started)
 - [Compatibility](Compatibility)
 - [Context Discipline](Context-Discipline)
+- [Production Discipline](Production-Discipline)
 - [Safety Rules](Safety-Rules)
 - [Lessons System](Lessons-System)
 - [Publishing Guide](Publishing-Guide)
